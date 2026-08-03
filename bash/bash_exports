@@ -7,6 +7,9 @@ PATH=$PATH:/home/guenael/.local/bin:/bin:/usr/bin:/usr/local/bin
 # 
 MANPATH=/usr/man
 
+# Adding RhIO to the PATH
+PATH=/home/guenael/git/Stage/humanoid_workspace/build/bin/:$PATH
+
 PATH=/usr/share/texpresso/build/:$PATH
 PATH=/home/guenael/.nvm/versions/node/v25.6.0/bin/npm:/home/guenael/.nvm/versions/node/v25.6.0/bin/node:$PATH
 
@@ -29,6 +32,11 @@ MANPATH=$MANPATH:$OPT_MAN:$USR_MAN:$NET_MAN
 
 # tex distribution
 PATH=/usr/local/texlive/2025/bin/x86_64-linux:$PATH
+
+# cargo
+if [ -d "/home/guenael/.cargo/" ]; then
+	PATH=/home/guenael/.cargo/bin:$PATH
+fi
 
 # Type de Terminal
 case $TERM in
@@ -99,7 +107,7 @@ update_git_branch() {
 
 PROMPT_COMMAND=update_git_branch
 
-export PS1='\[\033[01;33m\]\t\[\033[0m\]\[\033[01;97m\]|\[\033[0m\]\[\033[01;34m\]$(last_two_dirs)\[\033[0m\]${GIT_BRANCH:+\[\033[01;97m\]|\[\033[01;33m\]$GIT_BRANCH}\[\033[01;97m\] >\[\033[0m\] '
+export PS1='\[\033[01;32m\]@\h\[\033[00m\]|\[\033[01;33m\]\t\[\033[0m\]\[\033[01;97m\]|\[\033[0m\]\[\033[01;34m\]$(last_two_dirs)\[\033[0m\]${GIT_BRANCH:+\[\033[01;97m\]|\[\033[01;33m\]$GIT_BRANCH}\[\033[01;97m\] >\[\033[0m\] '
 
 PS2='-> '
 umask 077
@@ -115,6 +123,11 @@ export LM_LICENSE_FILE
 export PATH
 export EDITOR=/opt/nvim-linux-x86_64/bin/nvim
 export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
+
+export LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED=true
+export LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT=/home/guenael/git/Stage/Vision/
+export LABEL_STUDIO_BASE_DATA_DIR=/home/guenael/git/Stage/Vision/LabelStudio_data/
+export LABEL_STUDIO_DISABLE_SIGNUP_WITHOUT_LINK=true
 
 
 # PS1="\[\033[01;33m\]\t\[\033[0m\]\[\033[01;97m\]|\[\033[0m\]\[\033[01;34m\]\W/\[\033[0m\]\[\033[01;97m\]|\[\033[0m\]\[\033[01;33m\]$branch\[\033[0m\] \[\033[0m\]> "

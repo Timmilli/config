@@ -40,3 +40,17 @@ alias ccc="cc -Wall -std=c99 -o"
 # Shortcuts to change terminal opacity
 # (works on PopOs24.04 which uses COSMIC)
 alias change_opacity="~/.scripts/change_opacity.sh"
+alias simulate="~/git/Stage/mujoco-3.5.0/bin/simulate"
+
+# Screen related
+alias sls="screen -ls"
+alias sx="screen -x"
+alias ss="screen -S"
+
+alias sshconfig="cat ~/.ssh/config"
+
+alias wks="venv/bin/wks"
+
+alias yt-dlp="~/.yt_dlp/bin/yt-dlp --js-runtimes node --preset-alias mp4"
+
+alias prime-run="~/.scripts/prime-run.sh"

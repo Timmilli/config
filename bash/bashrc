@@ -149,3 +149,10 @@ unset __conda_setup
 # Zoxide 
 # https://github.com/ajeetdsouza/zoxide?tab=readme-ov-file#user-content-fn-1-c760a5676f96f6fe27212d0cba7478f8
 eval "$(zoxide init bash --cmd cd)"
+# Openrobot packages
+# Openrobot packages
+export PATH=/opt/openrobots/bin:$PATH
+export PKG_CONFIG_PATH=/opt/openrobots/lib/pkgconfig:$PKG_CONFIG_PATH
+export LD_LIBRARY_PATH=/opt/openrobots/lib:$LD_LIBRARY_PATH
+export PYTHONPATH=/opt/openrobots/lib/python3.12/site-packages:$PYTHONPATH
+export CMAKE_PREFIX_PATH=/opt/openrobots:$CMAKE_PREFIX_PATH
